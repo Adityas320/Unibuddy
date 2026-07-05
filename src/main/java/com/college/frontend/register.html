@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unibudy - Join Us</title>
+    <link rel="stylesheet" href="assert/ui/register.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <!-- Background Decorative Orbs -->
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+
+        <div class="container">
+            <!-- Left Side: Brand Content -->
+            <section class="brand-section">
+                <div class="logo-area">
+                    <img src="assert/logo.png" alt="Unibuddy" class="logo">
+                    <p class="tagline">Assist • Learn • Grow</p>
+                    <p class="sub-tagline">Start your journey with us 🚀</p>
+                </div>
+                <div class="mascot-area">
+                    <img src="assert/mascot.png" alt="Mascot" class="mascot">
+                </div>
+            </section>
+
+            <!-- Right Side: Registration Card -->
+            <section class="form-section">
+                <div class="glass-card">
+                    <h2>Join Unibuddy 👋</h2>
+                    <div>
+                        <div class="input-container">
+                            <i class="fa-regular fa-user"></i>
+                            <input type="text" id="name" placeholder="Full Name" required>
+                        </div>
+                        <div class="input-container">
+                            <i class="fa-regular fa-envelope"></i>
+                            <input type="email" id="email" placeholder="Email" required>
+                        </div>
+                        <div class="input-container">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" id="password" placeholder="Password" required>
+                        </div>
+                        <div class="input-container">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn" onclick="register()">Create Account</button>
+                      </div>
+                    <div class="footer-links">
+                        <span>Already have an account?</span>
+                        <a href="login.html">Login</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    
+  <script src="js/loginregister.js"></script>
+</body>
+</html>

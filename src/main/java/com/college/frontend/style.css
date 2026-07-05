@@ -1,0 +1,157 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #2c3e50;
+  color: white;
+}
+
+.nav-buttons button {
+  margin-left: 10px;
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.nav-buttons button:hover {
+  background: #3498db;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero p {
+  margin: 20px 0;
+  color: #555;
+}
+
+.start-btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.start-btn:hover {
+  background: #2980b9;
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+
+.card {
+  background: white;
+  margin: 10px;
+  padding: 25px;
+  border-radius: 10px;
+  width: 180px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.form-container {
+  width: 300px;
+  margin: 100px auto;
+  padding: 30px;
+  background: white;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-container input {
+  width: 90%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.form-container button {
+  padding: 10px 20px;
+  background: #3498db;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.dashboard {
+  text-align: center;
+  padding: 40px;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.box {
+  width: 200px;
+  height: 120px;
+  margin: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ACTIVE MODULE */
+.active {
+  background: #3498db;
+  color: white;
+}
+
+/* COMING SOON */
+.disabled {
+  background: #ccc;
+  color: #555;
+  cursor: not-allowed;
+}
+.container {
+  width: 400px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+.container input {
+  width: 90%;
+  margin: 8px 0;
+  padding: 10px;
+}
+
+.container button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  background: #3498db;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#matches {
+  margin-top: 20px;
+}

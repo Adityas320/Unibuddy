@@ -1,0 +1,288 @@
+
+/* ===== RESET ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+/* ===== BODY ===== */
+body{
+  background:linear-gradient(135deg,#8484c3,#c2b5ce);
+  color:rgb(37,7,82);
+  min-height:100vh;
+  text-align:center;
+}
+
+/* ===== HERO ===== */
+.hero{
+  padding:70px 20px 40px;
+}
+
+.hero h1{
+  font-size:42px;
+  font-weight:600;
+}
+
+.tagline{
+  margin-top:10px;
+  color:#270856;
+  font-size:18px;
+}
+
+/* ===== BUTTONS ===== */
+button{
+  margin:10px;
+  padding:12px 25px;
+  border-radius:30px;
+  border:none;
+  background:linear-gradient(135deg,#a143cd,#78aad5);
+  color:#fff;
+  cursor:pointer;
+  transition:.3s;
+}
+
+button:hover{
+  transform:translateY(-3px);
+  box-shadow:0 8px 25px rgba(123,97,255,.4);
+}
+
+/* ===== SEARCH ===== */
+#search{
+  width:60%;
+  margin:30px auto;
+  display:block;
+  padding:14px;
+  border-radius:30px;
+  border:1px solid rgba(212,205,218,.2);
+  outline:none;
+  background:rgba(255,255,255,.08);
+  color:white;
+}
+
+/* ===== SUBJECT GRID ===== */
+#subjects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+  padding:40px;
+}
+
+/* ===== CARD ===== */
+.card{
+  background:rgba(255,255,255,.06);
+  backdrop-filter:blur(12px);
+  padding:30px;
+  border-radius:22px;
+  cursor:pointer;
+  transition:.4s;
+  border:1px solid rgba(255,255,255,.1);
+  position:relative;
+  overflow:hidden;
+}
+
+.card::before{
+  content:"";
+  position:absolute;
+  width:150%;
+  height:150%;
+  background:linear-gradient(120deg,transparent,rgba(123,97,255,.3),transparent);
+  top:-50%;
+  left:-50%;
+  transform:rotate(25deg);
+  opacity:0;
+  transition:.5s;
+}
+
+.card:hover::before{
+  opacity:1;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 50px rgba(123,97,255,.3);
+}
+
+/* ===== SUBJECT PAGE ===== */
+.subject-container{
+  padding:40px;
+  max-width:1100px;
+  margin:auto;
+}
+
+#title{
+  font-size:36px;
+  margin-bottom:10px;
+}
+
+.section h2{
+  margin-top:30px;
+  color:#cdcaca;
+}
+
+/* ===== NOTES GRID ===== */
+/* #notes{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:20px;
+  margin-top:20px;
+} */
+ #notes,
+ #pyq{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:20px;
+  margin-top:20px;
+ }
+
+/* =====  CARD (common for notes & pyq)===== */
+.unit{
+  background:rgba(255,255,255,.06);
+  backdrop-filter:blur(10px);
+  padding:20px;
+  border-radius:18px;
+  width:250px;
+  border:1px solid rgba(255,255,255,.08);
+  transition:.3s;
+}
+
+.unit:hover{
+  transform:translateY(-6px);
+  box-shadow:0 10px 30px rgba(30,1,53,.25);
+}
+
+.unit h3{
+  margin-bottom:10px;
+}
+
+/* =====  BUTTON inside card===== */
+.unit a{
+  display:inline-block;
+  margin-top:10px;
+  padding:10px 16px;
+  border-radius:20px;
+  background:linear-gradient(135deg,#a143cd,#78aad5);
+  color:white;
+  text-decoration:none;
+  font-size:14px;
+}
+
+/* ===== PYQ BUTTON ===== */
+/* #pyq a{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 20px;
+  border-radius:25px;
+  background:linear-gradient(135deg,#a143cd,#78aad5);
+  color:white;
+  text-decoration:none;
+} */
+
+/* ===== UPLOAD PAGE ===== */
+.upload-container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin-top:40px;
+}
+
+.upload-card{
+  background:rgba(255,255,255,.06);
+  backdrop-filter:blur(15px);
+  padding:35px;
+  border-radius:25px;
+  text-align:center;
+  box-shadow:0 15px 40px rgba(0,0,0,.3);
+}
+
+.upload-subtext{
+  color:#bbb;
+  font-size:14px;
+  margin-bottom:15px;
+}
+
+.upload-card form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.upload-card input,
+.upload-card select{
+  padding:12px;
+  border-radius:10px;
+  border:none;
+  outline:none;
+}
+
+.upload-card button{
+  padding:12px;
+  border-radius:10px;
+  border:none;
+  background:linear-gradient(135deg,#a143cd,#78aad5);
+  color:white;
+  cursor:pointer;
+}
+form {
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 20px;
+  width: 340px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+form button {
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(135deg, #a143cd, #78aad5);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  transform: scale(1.05);
+}
+
+/* ===== UPLOAD BUTTON HOME ===== */
+.upload-btn-container{
+  text-align:center;
+  margin-top:40px;
+}
+
+.upload-btn-container button{
+  padding:14px 28px;
+  font-size:16px;
+}
+
+.upload-btn-container button:hover{
+  transform:scale(1.08);
+  box-shadow:0 10px 30px rgba(30,1,53,.25);
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:600px){
+
+  #search{
+    width:90%;
+  }
+
+  .hero h1{
+    font-size:32px;
+  }
+
+}

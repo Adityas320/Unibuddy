@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unibuddy -Login</title>
+     <link rel="icon" type="image/x-icon" href="favicon.png">
+    <link rel="stylesheet" href="assert/ui/login.css">
+
+</head>
+<body>
+
+    <div class="content">
+
+        <!-- Animated background elements -->
+        <div class="bg-overlay"></div>
+        <div class="bubbles">
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+        </div>
+        
+        <div class="container">
+            <!-- Branding Section -->
+            <div class="branding-section">
+                <img src="assert/logo.png" alt="Unibuddy" class="heading-img">
+                <div class="mascot-wrapper">
+                    <img src="assert/mascot.png" alt="Mascot" class="mascot-img">
+                </div>
+            </div>
+            
+            <!-- Login Section -->
+            <div class="login-card">
+                <div class="card-content">
+                    <h2>Welcome Back</h2>
+                    <p>Ready to learn something new today?</p>
+                    <form id="loginForm">
+                        <input type="email" id="email" placeholder="Email Address" required>
+                        <input type="password" id="password" placeholder="Password" required>
+                        <button type="submit" class="login-btn" onclick="login()">Start Learning</button>
+                    </form>
+                    <p id="error" style="color:red;"></p>
+                    
+                    <a href="#" class="forgot-pass" onclick="goToForgotPassword()">
+    Forgot Password?
+</a>
+
+<div class="extra-actions">
+
+    <button
+        class="secondary-btn"
+        onclick="goToSignup()"
+        type="button"
+    >
+         Create Account
+    </button>
+
+    <button
+        class="secondary-btn home-btn"
+        onclick="goToLandingPage()"
+        type="button"
+    >
+         Back To Home
+    </button>
+
+</div>
+
+                </div>
+            </div>
+        </div>
+        <div class="container-2">
+            
+        </div>
+    </div>
+    <script src="js/loginregister.js"></script>
+    </body>
+    </html>
+    

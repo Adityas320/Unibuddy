@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Local Help</title>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+  <link rel="stylesheet" href="localhelp.css">
+</head>
+<body>
+    <!-- ========================= -->
+    <!-- NAVBAR -->
+    <!-- ========================= -->
+
+    <nav class="navbar">
+
+        <h1>
+            🆘 Local Help
+        </h1>
+
+        <button onclick="goBack()">
+            Dashboard
+        </button>
+
+    </nav>
+
+<div class="container">
+
+  <!-- LEFT PANEL -->
+  <div class="sidebar">
+    <h2>📍 Local Help</h2>
+
+    <!-- SINGLE PERSON CARD -->
+    <div class="helper-card">
+      <img src="assert/profile.JPG" class="profile"/>
+
+      <h3>Aditya Choubey</h3>
+      <p><strong>Branch:</strong> CSE</p>
+      <p><strong>Year:</strong> 3rd</p>
+      <p class="address">
+        Indraprastha Colony,<br>
+        Puran Pura,<br>
+        Ahemadpura Road,<br>
+        Vidisha
+      </p>
+    </div>
+
+  </div>
+
+  <!-- MAP -->
+  <div id="map"></div>
+
+</div>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="js/localhelp.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

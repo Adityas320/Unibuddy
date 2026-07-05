@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lost & Found</title>
+  <link rel="stylesheet" href="lostfound.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Lost & Found</div>
+    <button onclick="goBack()">⬅ Dashboard</button>
+  </nav>
+
+  <!-- MAIN BUTTONS -->
+  <div class="menu">
+    <button onclick="showSection('reportLost')">Report Lost</button>
+    <button onclick="showSection('viewLost')">View Lost Items</button>
+    <button onclick="showSection('reportFound')">Report Found</button>
+    <button onclick="showSection('viewFound')">View Found Items</button>
+    <button onclick="showSection('matched')">Notifications</button>
+    <button onclick="showSection('reunited')">Reunited Items</button>
+  </div>
+
+  <!-- REPORT LOST -->
+  <div id="reportLost" class="section">
+    <h2>Report Lost Item</h2>
+    <input id="lostName" placeholder="Item Name">
+    <input id="lostDesc" placeholder="Description">
+    <input id="lostLocation" placeholder="Location">
+    <input type="file" id="lostFile">
+    <button onclick="addLost()">Submit Lost</button>
+  </div>
+
+  <!-- REPORT FOUND -->
+  <div id="reportFound" class="section" style="display:none;">
+    <h2>Report Found Item</h2>
+    <input id="foundName" placeholder="Item Name">
+    <input id="foundDesc" placeholder="Description">
+    <input id="foundLocation" placeholder="Location">
+    <input type="file" id="foundFile">
+    <button onclick="addFound()">Submit Found</button>
+  </div>
+
+  <!-- VIEW LOST -->
+  <div id="viewLost" class="section" style="display:none;">
+    <h2>Lost Items</h2>
+    <div id="lostItemsContainer" class="grid"></div>
+  </div>
+
+  <!-- VIEW FOUND -->
+  <div id="viewFound" class="section" style="display:none;">
+    <h2>Found Items</h2>
+    <div id="foundItemsContainer" class="grid"></div>
+  </div>
+
+  <!-- MATCHED -->
+  <div id="matched" class="section" style="display:none;">
+    <h2>Notifications</h2>
+    <div id="matchedContainer"></div>
+  </div>
+
+  <script src="script.js"></script>
+  <div id="popup" class="popup" style="display:none;">
+  <div class="popup-content">
+    <h3>Send Request</h3>
+    <input id="reqName" placeholder="Your Name">
+    <input id="reqContact" placeholder="Contact Number">
+    <button onclick="sendRequest()">Send</button>
+    <button onclick="closePopup()">Cancel</button>
+  </div>
+</div>
+<div id="reunited" class="section" style="display:none;">
+    <h2>Reunited Items 🎉</h2>
+    <div id="reunitedContainer" class="grid"></div>
+</div>
+</body>
+</html>

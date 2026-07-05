@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Upload</title>
+  <link rel="stylesheet" href="assert/ui/resource.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+  <!-- <button class="back-btn" onclick="goBack()">Back</button> --> 
+<div class="hero">
+  <h1>📤 Upload Notes</h1>
+  <p class="tagline">Add chapter-wise notes & PYQs for your classmates</p>
+</div>
+  <div class="upload-container">
+  <div class="upload-card">
+    
+    <form id="form">
+      <input type="text" id="subject" placeholder="Subject Name" required>
+      <input type="text" id="chapter" placeholder=" Notes Title" required>
+      <input type="text" id="link" placeholder="Google Drive Link" required>
+      <select id="type" required>
+        <option value="">Select Type</option>
+        <option value="notes">Notes</option>
+        <option value="pyq">PYQ</option>
+      </select>
+      <button type="submit">Upload</button>
+    </form>
+
+  </div>
+</div>
+</div>
+<script>
+  console.log("Upload page loaded");
+</script>
+<script src="js/resource.js"></script>
+<script src="js/data.js"></script>
+
+</body>
+</html>
+
+

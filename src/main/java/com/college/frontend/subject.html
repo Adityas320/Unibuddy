@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Subject</title>
+  <link rel="stylesheet" href="assert/ui/resource.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- <button class="back-btn" onclick="goBack()">Back</button> -->
+    
+
+<div class="subject-container">
+
+  <h1 id="title"></h1>
+
+  <div class="section">
+    <p>Access all study materials for this subject</p>
+    <h2>Complete Notes</h2>
+    <div id="notes" class="grid"></div>
+  </div>
+
+  <div class="section">
+    <h2>Previous Year Questions</h2>
+    <div id="pyq" class="grid"></div>
+  </div>
+  <!-- UPLOAD BUTTON -->
+  <div class="upload-btn-container">
+    <button onclick="goToUpload()">Upload Notes</button>
+  </div>
+
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/resource.js"></script>
+
+</body>
+</html>

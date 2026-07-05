@@ -1,0 +1,525 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+
+    --primary-blue: #9FA8DA;
+
+    --text-dark: #4A4A68;
+
+    --text-muted: #8E8EA0;
+
+    --glass-bg: rgba(255, 255, 255, 0.55);
+}
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+
+    min-height: 100vh;
+
+    background:
+        url("assert/background.png")
+        no-repeat center/cover;
+
+    overflow-x: hidden;
+
+    position: relative;
+
+    padding-bottom: 80px;
+}
+
+/* ========================= */
+/* DECOR */
+/* ========================= */
+
+.bg-decor {
+
+    position: fixed;
+
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at 80% 10%,
+            rgba(159,168,218,0.2),
+            transparent 40%
+        );
+
+    z-index: -2;
+}
+
+.glow {
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    filter: blur(90px);
+
+    opacity: 0.3;
+
+    z-index: -1;
+}
+
+.glow1 {
+
+    width: 300px;
+
+    height: 300px;
+
+    background: #b8d8ff;
+
+    top: 100px;
+
+    left: -80px;
+}
+
+.glow2 {
+
+    width: 250px;
+
+    height: 250px;
+
+    background: #d8c6ff;
+
+    bottom: 0;
+
+    right: 0;
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+.navbar {
+
+    width: 92%;
+
+    margin: 30px auto 0;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 10px 25px;
+
+    position: relative;
+
+    z-index: 10;
+}
+
+.logo {
+
+    width: 170px;
+
+    opacity: 0.95;
+}
+
+.logo {
+
+    width: 200px;
+}
+
+.nav-right button {
+
+    border: none;
+
+    padding: 12px 22px;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    margin-left: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #9FA8DA,
+            #7986CB
+        );
+
+    color: white;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.nav-right button:hover {
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 10px 20px rgba(121,134,203,0.3);
+}
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.hero {
+
+    width: 92%;
+
+    margin: 10px auto 50px;
+
+    min-height: 78vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 40px;
+
+    padding: 40px 50px;
+
+    border-radius: 40px;
+
+    background:
+        rgba(255,255,255,0.22);
+
+    backdrop-filter: blur(14px);
+
+    border:
+        1px solid rgba(255,255,255,0.4);
+
+    overflow: hidden;
+
+    position: relative;
+}
+
+.hero-text {
+
+    flex: 1;
+
+    z-index: 2;
+}
+
+.hero-text h1 {
+
+    font-size: 5.2rem;
+
+    line-height: 1;
+
+    color: #4A4A68;
+
+    margin-bottom: 25px;
+
+    font-weight: 700;
+}
+
+.hero-text p {
+
+    font-size: 1.2rem;
+
+    color: #6f6f89;
+
+    line-height: 1.8;
+
+    max-width: 520px;
+}
+.hero-text span {
+
+    font-weight: 400;
+}
+
+
+
+.hero-image {
+
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    position: relative;
+}
+
+.mascot {
+
+    width: 430px;
+
+    filter:
+        drop-shadow(
+            0 20px 40px rgba(0,0,0,0.08)
+        );
+}
+.hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+
+    height: 500px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(159,168,218,0.28),
+            transparent 70%
+        );
+
+    top: -120px;
+
+    right: -80px;
+}
+
+.hero::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 300px;
+
+    height: 300px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255,255,255,0.45),
+            transparent 70%
+        );
+
+    bottom: -120px;
+
+    left: -80px;
+}
+
+/* FLOAT */
+
+.floating {
+
+    animation:
+        float 5s ease-in-out infinite;
+}
+
+@keyframes float {
+
+    0%,100% {
+
+        transform: translateY(0);
+    }
+
+    50% {
+
+        transform: translateY(-20px);
+    }
+}
+
+/* ========================= */
+/* FEATURES */
+/* ========================= */
+
+.features {
+
+    width: 92%;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px,1fr));
+
+    gap: 25px;
+}
+
+/* ========================= */
+/* CARD */
+/* ========================= */
+
+.card {
+
+    background: var(--glass-bg);
+
+    backdrop-filter: blur(18px);
+
+    border:
+        1px solid rgba(255,255,255,0.45);
+
+    border-radius: 28px;
+
+    padding: 35px 25px;
+
+    text-align: center;
+
+    transition: 0.4s;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.05);
+}
+
+.card:hover {
+
+    transform:
+        translateY(-8px)
+        scale(1.03);
+
+    background:
+        rgba(255,255,255,0.8);
+
+    box-shadow:
+        0 20px 40px rgba(0,0,0,0.08);
+}
+
+.card-icon {
+
+    width: 70px;
+
+    height: 70px;
+
+    margin: 0 auto 18px;
+
+    border-radius: 22px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 30px;
+}
+
+/* GLASS COLORS */
+
+.glass-blue {
+
+    background:
+        rgba(187,222,251,0.45);
+}
+
+.glass-yellow {
+
+    background:
+        rgba(255,249,196,0.5);
+}
+
+.glass-green {
+
+    background:
+        rgba(200,230,201,0.45);
+}
+
+.glass-red {
+
+    background:
+        rgba(255,205,210,0.45);
+}
+
+.glass-purple {
+
+    background:
+        rgba(225,190,231,0.45);
+}
+
+.glass-pink {
+
+    background:
+        rgba(248,187,208,0.45);
+}
+
+.glass-orange {
+
+    background:
+        rgba(255,224,178,0.45);
+}
+
+.card h3 {
+
+    font-size: 1.2rem;
+
+    color: var(--text-dark);
+
+    margin-bottom: 10px;
+}
+
+.card p {
+
+    color: var(--text-muted);
+
+    font-size: 0.92rem;
+
+    line-height: 1.6;
+}
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media (max-width: 900px) {
+
+    .hero {
+
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .hero-text {
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .hero-text h1 {
+
+        font-size: 3rem;
+    }
+
+    .mascot {
+
+        width: 250px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .features {
+
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text h1 {
+
+        font-size: 2.3rem;
+    }
+
+    .logo {
+
+        width: 150px;
+    }
+
+    .navbar {
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+}

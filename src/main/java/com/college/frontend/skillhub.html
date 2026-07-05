@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Skill Exchange Hub</title>
+
+    <link
+        rel="stylesheet"
+        href="skillhub.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- BACKGROUND -->
+    <!-- ========================= -->
+
+    <div class="glow glow1"></div>
+    <div class="glow glow2"></div>
+
+    <!-- ========================= -->
+    <!-- NAVBAR -->
+    <!-- ========================= -->
+
+    <nav class="navbar">
+
+        <img
+            src="assert/logo.png"
+            class="logo"
+        >
+
+        <div class="nav-buttons">
+
+            <button
+                onclick="window.location.href='dashboard.html'"
+            >
+                Dashboard
+            </button>
+
+            <button onclick="logout()">
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+    <!-- ========================= -->
+    <!-- MINI HERO -->
+    <!-- ========================= -->
+
+    <section class="mini-hero">
+
+        <div class="mini-left">
+
+            <h1>
+                Skill Exchange Hub ✨
+            </h1>
+
+            <p>
+                Learn skills from students,
+                teach what you know,
+                and grow together.
+            </p>
+
+        </div>
+
+        <img
+            src="assert/mascot.png"
+            class="mini-mascot floating"
+        >
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FEATURE CARDS -->
+    <!-- ========================= -->
+
+    <section class="dashboard-grid">
+
+        <!-- CREATE -->
+
+        <div
+            class="dashboard-card"
+            onclick="openSection('create')"
+        >
+
+            <div class="icon blue">
+                ➕
+            </div>
+
+            <h3>Create Request</h3>
+
+            <p>
+                Publish your learning request
+            </p>
+
+        </div>
+
+        <!-- EXPLORE -->
+
+        <div
+            class="dashboard-card"
+            onclick="openSection('explore')"
+        >
+
+            <div class="icon green">
+                🌍
+            </div>
+
+            <h3>Explore Requests</h3>
+
+            <p>
+                Discover students to connect with
+            </p>
+
+        </div>
+
+        <!-- SUCCESS -->
+
+        <div
+            class="dashboard-card"
+            onclick="openSection('success')"
+        >
+
+            <div class="icon yellow">
+                🏆
+            </div>
+
+            <h3>Successful Exchanges</h3>
+
+            <p>
+                View completed collaborations
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- CREATE SECTION -->
+    <!-- ========================= -->
+
+    <section
+        id="createSection"
+        class="glass-card section active-section"
+    >
+
+        <div class="section-header">
+
+            <h2>
+                Create Skill Exchange
+            </h2>
+
+            <p>
+                Publish your request and connect
+                with learners instantly.
+            </p>
+
+        </div>
+
+        <div class="form-grid">
+
+            <input
+    type="text"
+    id="requesterName"
+    placeholder="Your Name"
+>
+
+<input
+    type="text"
+    id="requesterPhone"
+    placeholder="Phone Number"
+>
+
+<input
+    type="text"
+    id="skillOffered"
+    placeholder="Skill You Can Teach"
+>
+
+<input
+    type="text"
+    id="skillWanted"
+    placeholder="Skill You Want To Learn"
+>
+
+        </div>
+
+        <textarea
+            id="description"
+            placeholder="Describe your learning goals..."
+        ></textarea>
+
+        <button
+            class="publish-btn"
+            onclick="publishRequest()"
+        >
+            Publish Request
+        </button>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- EXPLORE REQUESTS -->
+    <!-- ========================= -->
+
+    <section
+        id="exploreSection"
+        class="glass-card section hidden-section"
+    >
+
+        <div class="section-header">
+
+            <h2>
+                🌍 Explore Requests
+            </h2>
+
+            <p>
+                Find students with matching interests
+            </p>
+
+        </div>
+
+        <div
+            id="requestsContainer"
+            class="requests-grid"
+        >
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- SUCCESSFUL EXCHANGES -->
+    <!-- ========================= -->
+
+    <section
+        id="successSection"
+        class="glass-card section hidden-section"
+    >
+
+        <div class="section-header">
+
+            <h2>
+                🏆 Successful Exchanges
+            </h2>
+
+            <p>
+                Celebrating collaborative learning
+            </p>
+
+        </div>
+
+        <div
+            id="successfulContainer"
+            class="success-grid"
+        >
+
+        </div>
+
+    </section>
+
+    <script src="js/skillhub.js"></script>
+
+</body>
+
+</html>

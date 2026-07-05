@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reset Password - UniBuddy</title>
+  <link rel="stylesheet" href="assert/ui/forgot.css">
+</head>
+<script>
+
+window.onload = function () {
+
+  const token =
+    localStorage.getItem("token");
+
+  if (!token) return;
+
+  try {
+
+    const payload =
+      JSON.parse(atob(token.split('.')[1]));
+
+    const currentTime =
+      Date.now() / 1000;
+
+    if (payload.exp < currentTime) {
+
+      localStorage.clear();
+
+      return;
+    }
+
+    const role =
+      payload.role?.replace("ROLE_", "") ||
+      payload.authorities?.[0]?.replace("ROLE_", "") ||
+      "USER";
+
+    window.location.replace(
+      role === "ADMIN"
+      ? "admin.html"
+      : "dashboard.html"
+    );
+
+  } catch {
+
+    localStorage.clear();
+  }
+};
+
+</script>
+<body>
+
+  <div class="container">
+    
+    <!-- Left Side -->
+    <div class="left">
+      <h1>Reset Your Password</h1>
+      <p>Enter a new password to regain access to your account.</p>
+
+      <input type="email" id="email" placeholder="Enter email"><br><br>
+      <input type="password" id="newPassword" placeholder="New password"><br><br>
+
+      <button onclick="resetPassword()">Reset Password</button>
+    </div>
+
+    <!-- Right Side (Mascot) -->
+    <div class="right">
+      <img src="assert/mascot.png" alt="Mascot">
+    </div>
+
+  </div>
+  <script src="js/forgot.js"></script>
+</body>
+</html>
